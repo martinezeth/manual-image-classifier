@@ -1,7 +1,7 @@
 # Manual Image Classifier
 
 ## Description
-This script is a tool for manually classifying images into predefined categories. It connects to a remote server to fetch images, displays them to the user, and allows the user to classify these images into various categories based on visual inspection.
+Keyboard-driven image labeling tool built for the NASA Eclipse Megamovie classifier at Sonoma State; the team's CNN reached ~88% across 8 classes.
 
 ## Features
 - Connects to a remote server using SSH
